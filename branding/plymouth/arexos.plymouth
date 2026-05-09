@@ -1,0 +1,7 @@
+[Plymouth Theme]
+Name=Arex OS
+Description=Arex OS Boot Theme
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/arexos

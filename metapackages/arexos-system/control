@@ -1,0 +1,14 @@
+Source: arexos-system
+Section: metapackages
+Priority: required
+Maintainer: Arex OS Developers <dev@arexos.org>
+Standards-Version: 4.6.2
+
+Package: arexos-system
+Architecture: all
+Depends:
+ arexos-desktop,
+ systemd,
+ sudo
+Description: Arex OS System Base
+ Installs core system defaults and integration components.

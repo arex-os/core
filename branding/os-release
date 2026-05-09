@@ -1,0 +1,6 @@
+NAME="Arex OS"
+VERSION="0.1"
+ID=arexos
+PRETTY_NAME="Arex OS 0.1 (Prototype)"
+HOME_URL="https://arexos.org"
+SUPPORT_URL="https://github.com/arex-os"

@@ -1,0 +1,2 @@
+# Arex OS GRUB Theme (placeholder)
+title-text: "Arex OS"

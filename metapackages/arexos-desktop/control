@@ -1,0 +1,17 @@
+Source: arexos-desktop
+Section: metapackages
+Priority: optional
+Maintainer: Arex OS Developers <dev@arexos.org>
+Standards-Version: 4.6.2
+
+Package: arexos-desktop
+Architecture: all
+Depends:
+ gnome-shell,
+ gnome-session,
+ gdm3,
+ flatpak,
+ gnome-software,
+ gnome-software-plugin-flatpak
+Description: Arex OS Desktop Environment
+ Installs the default Arex OS GNOME desktop.

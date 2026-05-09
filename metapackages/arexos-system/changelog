@@ -1,0 +1,5 @@
+arexos-system (0.1) unstable; urgency=medium
+
+  * Initial system metapackage.
+
+ -- Arex OS Developers <dev@arexos.org>
